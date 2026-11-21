@@ -40,6 +40,13 @@
 * **Experiments A & C (Successful Vote from Second Account):** `Account 2` cast a valid vote for `Bob`, updating `Bob` to `Votes: 1` and locking `Account 2`'s buttons to `Already Voted` (`screenshots/14_part5_part6_expAC_account2_voted_bob.png`).
 * Verified the confirmed transaction on Sepolia Etherscan (`screenshots/15_part6_etherscan_tx_receipt.png`).
 
+## How to Run the Voting DApp
+1. Install the **MetaMask** browser extension and switch the active network to **Sepolia** (`11155111`).
+2. Ensure your testing account has Sepolia test ETH.
+3. Open the project in **VS Code** and launch `frontend/index.html` using **Live Server** (do not open directly via `file://`).
+4. Open `http://127.0.0.1:5500` in your browser.
+5. Click **Connect MetaMask**, approve the connection, view live candidate vote counts, and cast a vote.
+
 ## Sample Transaction & Experiment Summary (Part 6)
 * **Successful Vote Tx Hash (Account 2 `0xF3Ab612684E511C1351B8b309210584Fe6f3d73C`):** `0x9b68d3f557f8b8aaa6ee7cb2a3767157e767bee454b9989fb2165fb542f1b301`
 * **Block Number:** `12183131`
